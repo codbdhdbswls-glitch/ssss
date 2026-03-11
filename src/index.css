@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+.markdown-body p {
+  margin-bottom: 0.75em;
+}
+.markdown-body p:last-child {
+  margin-bottom: 0;
+}

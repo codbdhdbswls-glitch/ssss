@@ -1,0 +1,5 @@
+{
+  "name": "Sunflower",
+  "description": "차해원의 프로필, 일기장, 그리고 대화가 가능한 메신저가 포함된 데스크탑 인터페이스입니다.",
+  "requestFramePermissions": []
+}
